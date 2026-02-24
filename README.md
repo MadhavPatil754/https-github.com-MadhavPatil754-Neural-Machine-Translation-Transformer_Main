@@ -37,7 +37,7 @@ The final pipeline operates in the following stages:
 
 ## 🏆 Performance & Architectural Comparison
 
-We evaluated both models using the **BLEU score**, a standard metric for translation quality. The Transformer architecture demonstrates a massive improvement over the baseline Seq2Seq model.
+Evaluated both models using the **BLEU score**, a standard metric for translation quality. The Transformer architecture demonstrates a massive improvement over the baseline Seq2Seq model.
 ---
 
 Here is a direct statistical comparison of the two models. The Transformer architecture provides a significant improvement in translation quality, even with fewer training epochs.
@@ -139,12 +139,5 @@ The models were trained on publicly available parallel corpora:
 
 ---
 
-## 🧑‍Submission By:
 
-* [**Madhav Sanjay Patil**]
-
-
-### Acknowledgments
-*   This project was completed as part of our coursework at the **International Institute of Information Technology, Bangalore**.
-*   We thank the creators of the open-source libraries and datasets that made this work possible.
 
